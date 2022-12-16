@@ -1,0 +1,95 @@
+Game Won: False
+Score: 0
+Bases Saved: 0
+Missiles Fired: 0
+Enemy Missiles Fired: 6
+Enemy Missiles Destroyed: 0
+Accuracy: 0
+----------------------------------------
+Game Won: False
+Score: 0
+Bases Saved: 0
+Missiles Fired: 0
+Enemy Missiles Fired: 7
+Enemy Missiles Destroyed: 0
+Accuracy: 0
+----------------------------------------
+Game Won: False
+Score: 0
+Bases Saved: 0
+Missiles Fired: 0
+Enemy Missiles Fired: 8
+Enemy Missiles Destroyed: 0
+Accuracy: 0
+----------------------------------------
+Game Won: False
+Score: 0
+Bases Saved: 0
+Missiles Fired: 2
+Enemy Missiles Fired: 6
+Enemy Missiles Destroyed: 0
+Accuracy: 0.0
+----------------------------------------
+Game Won: True
+Score: 4
+Bases Saved: 2
+Missiles Fired: 7
+Enemy Missiles Fired: 10
+Enemy Missiles Destroyed: 4
+Accuracy: 0.5714285714285714
+----------------------------------------
+Game Won: True
+Score: 4
+Bases Saved: 3
+Missiles Fired: 7
+Enemy Missiles Fired: 10
+Enemy Missiles Destroyed: 4
+Accuracy: 0
+----------------------------------------
+Game Won: True
+Score: 2
+Bases Saved: 3
+Missiles Fired: 7
+Enemy Missiles Fired: 10
+Enemy Missiles Destroyed: 2
+Accuracy: 28
+----------------------------------------
+Game Won: True
+Score: 3
+Bases Saved: 3
+Missiles Fired: 8
+Enemy Missiles Fired: 10
+Enemy Missiles Destroyed: 3
+Accuracy: 37%
+----------------------------------------
+Game Won: True
+Score: 2
+Bases Saved: 3
+Missiles Fired: 7
+Enemy Missiles Fired: 10
+Enemy Missiles Destroyed: 2
+Accuracy: 28%
+----------------------------------------
+Game Won: True
+Score: 6
+Bases Saved: 2
+Missiles Fired: 18
+Enemy Missiles Fired: 20
+Enemy Missiles Destroyed: 6
+Accuracy: 33%
+----------------------------------------
+Game Won: True
+Score: 5
+Bases Saved: 2
+Missiles Fired: 17
+Enemy Missiles Fired: 20
+Enemy Missiles Destroyed: 5
+Accuracy: 29%
+----------------------------------------
+Game Won: True
+Score: 1
+Bases Saved: 2
+Missiles Fired: 16
+Enemy Missiles Fired: 20
+Enemy Missiles Destroyed: 1
+Accuracy: 6%
